@@ -12,5 +12,5 @@ SRCREV = "f5620c7b0c6f7ca06e2ee483ed2a0377204b6682"
 inherit qt6-cmake
 
 DEPENDS += "qml-asteroid asteroid-generate-desktop-native qttools-native qtdeclarative-native qtlocation espeak"
-RDEPENDS:${PN} += "espeak qtlocation-qmlplugins qtpositioning-geoclue"
+RDEPENDS:${PN} += "espeak qtlocation-qmlplugins qtpositioning-geoclue qtpositioning-qmlplugins"
 FILES:${PN} += "/usr/share/translations/"
